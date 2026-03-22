@@ -1,0 +1,10 @@
+[package]
+name = "cluster"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iced = {version = "0.14.0", features = ["canvas"]}
+smallvec = "1.15.1"
+strum = { version = "0.28.0", features = ["strum_macros"] }
+strum_macros = "0.28.0"
